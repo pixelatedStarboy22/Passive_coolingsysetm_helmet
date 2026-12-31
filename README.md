@@ -2,6 +2,8 @@
 
 An interactive, browser-based 3D engineering prototype built with **React**, **Three.js / React Three Fiber**, **Recharts**, and the **Inkworks** drafting-sheet visualization style (with toggleable Dark Presentation theme matching the Review 1 deck).
 
+**Live Demo:** https://pixelatedstarboy22.github.io/Passive_coolingsysetm_helmet/
+
 > **Important Disclaimer:** This is a **conceptual academic engineering prototype**, NOT a certified road-use motorcycle helmet and NOT a CFD simulation. Modifying a certified helmet voids ECE 22.06 / DOT / Snell safety certifications. All thermal calculations use preliminary lumped-parameter assumptions requiring CFD and physical testing validation.
 
 ## Quick Start
